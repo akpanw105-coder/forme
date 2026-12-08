@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="FORME Icon Logo — Light on Dark">
+  <rect width="256" height="256" rx="24" fill="#111111"/>
+  <rect x="12" y="12" width="232" height="232" rx="16" fill="none" stroke="#F5F2EC" stroke-opacity="0.16" stroke-width="2"/>
+  <g transform="translate(86, 62)">
+    <polygon points="0,12 12,0 26,0 26,132 0,132" fill="#F5F2EC"/>
+    <polygon points="26,0 92,0 78,24 26,24" fill="#F5F2EC"/>
+    <polygon points="26,54 72,54 62,74 26,74" fill="#B49A70"/>
+  </g>
+</svg>

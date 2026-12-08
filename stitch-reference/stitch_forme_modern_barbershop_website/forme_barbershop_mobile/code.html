@@ -1,0 +1,799 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FORME — Modern Barbershop | Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-beige': '#8C7D70',
+        'charcoal': '#2A2A2A',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'light-primary': '#141414',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2A2A2A',
+        'light-on-primary-container': '#F5F3F0',
+        'light-secondary': '#695C50',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAE2DA',
+        'light-on-secondary-container': '#392E24',
+        'light-tertiary': '#30312F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#E4E2DF',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#C4C7C7',
+        'light-inverse-surface': '#1B1C1A',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#C8C6C5',
+        'dark-primary': '#F2F0ED',
+        'dark-on-primary': '#141414',
+        'dark-primary-container': '#2A2A2A',
+        'dark-on-primary-container': '#F2F0ED',
+        'dark-secondary': '#D5C3B5',
+        'dark-on-secondary': '#392E24',
+        'dark-secondary-container': '#514539',
+        'dark-on-secondary-container': '#F2DFD0',
+        'dark-tertiary': '#CAC6C4',
+        'dark-on-tertiary': '#32302F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#5F5E5E',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Reddit Sans Condensed"', 'sans-serif'],
+        'headline': ['"Reddit Sans Condensed"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans+Condensed:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Mobile Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-4 h-16 flex items-center justify-between gap-3">
+        <a href="#home" class="font-display text-headline-lg-mobile text-light-on-surface tracking-tight uppercase" data-design-text-token="headline-lg-mobile">FORME</a>
+
+        <div class="flex items-center gap-2">
+          <a href="#booking" data-component-id="button-primary-compact" data-component-type="button" data-component-variant="compact" class="inline-flex items-center justify-center px-4 py-2 bg-light-primary text-light-on-primary rounded font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-charcoal">
+            <span data-design-text-token="label-md">Book Now</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 bg-transparent text-light-on-surface border border-light-outline-variant rounded transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Functional Mobile Menu -->
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" class="hidden border-t border-light-outline-variant bg-light-surface-container-low px-4 py-4 flex flex-col gap-3">
+        <a href="#home" onclick="closeMobileMenu()" class="py-2 font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Home</a>
+        <a href="#services" onclick="closeMobileMenu()" class="py-2 font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Services</a>
+        <a href="#about" onclick="closeMobileMenu()" class="py-2 font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">About</a>
+        <a href="#contact" onclick="closeMobileMenu()" class="py-2 font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Mobile Hero -->
+      <section id="home" class="px-4 py-8 flex flex-col gap-6 border-b border-light-outline-variant">
+        <div class="overflow-hidden rounded border border-light-outline-variant bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZ1Ur4USuvbb7YtJ5g7FuaN39Q55pY1UhKBHMxb88kPXS_LNianut8IhkghWi8yXxE_d34MYDnYd4dZRJOQ6cP1_ISxBtT4aeh1e28Ded2i00jX19NP-VUO10B8n8xFn-5DvuWbUKHDWyGdEFfNh8YVpiK2DKQVtMgfwm-apWdleORbR2ecgdtMgl0KZGYJfAHMENXFduXZ5B1j3HP-dJB4B2vC0HfbS5wAk6wMUpuKFvhSrE" alt="Barber crafting a precision fade at FORME Barbershop in Los Angeles" class="w-full h-64 object-cover">
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-widest" data-design-text-token="label-md">Los Angeles, California</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-display text-display-lg-mobile text-light-on-surface uppercase text-balance" data-design-text-token="display-lg-mobile">GOOD CUTS. NO COMPROMISE.</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Precision cuts, clean fades and exceptional grooming. Your style starts here.</p>
+
+          <div class="flex flex-col gap-3 pt-2">
+            <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-charcoal">
+              <span data-design-text-token="label-lg">Book Your Appointment</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+            <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high">
+              <span data-design-text-token="label-lg">View Services</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Intro & Small Gallery -->
+      <section class="px-4 py-10 bg-light-surface-container-low border-b border-light-outline-variant flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-widest" data-design-text-token="label-md">The Standard</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">Architectural grooming in Los Angeles.</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Every cut starts with a focused consultation, clean sectioning, and sharp detailing tailored to your hair texture.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <figure class="flex flex-col gap-2">
+            <div class="overflow-hidden rounded border border-light-outline-variant bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDsrldebQ81F3E9-CzxG81ep-x_BoTIGJ9nzGY2DKnaJ5Y-45XOdIKLIhiHfXYYPejhDTxt-KQS2XXO20UPMQe4KuW0rNNBN4KjiSaO6p4IxGjr_ma9WonamnHyAXvTbRBZlu0sz7ABe-cTLjaQzqV1uSgjCyrjohOxNi-CyvF5mVZ6OaK09BM7hZZKFjvtxZL3lguIqxio1Supf5tdQRhpitdJLvq1l7midd8dozJs_uHW-WndNoMtSlx" alt="Low fade haircut" class="w-full h-48 object-cover">
+            </div>
+            <figcaption class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Low Fade</figcaption>
+          </figure>
+          <figure class="flex flex-col gap-2">
+            <div class="overflow-hidden rounded border border-light-outline-variant bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfUel8kAAfm9Y7-ISEoVZu6KTqebbdnKzHRYB8dWROdPVkWkC0iFCR2swpbnlUviaixQHUX2eBCpLbh0yqNfv03-seEWqVCaFgMIfxtD9lVBGU8Y76H1sVCsdLQfUrea0lmSRb8uPhsPyzLReSRmM-k1A5dYahDqq1isQwEeg7lLGIUqD-ZuyWyuD0f3lQjsUb7Dc4LkmCYDYZQmfiNCVGPdYqtoOUTk0hGf0YuZ3WxJeaqd6Nd4tQN_-ORU4" alt="Classic scissor haircut" class="w-full h-48 object-cover">
+            </div>
+            <figcaption class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Classic Haircut</figcaption>
+          </figure>
+          <figure class="flex flex-col gap-2">
+            <div class="overflow-hidden rounded border border-light-outline-variant bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDC_BViUzGlN4s-Wm1oTt00QXvTiCjeyAv_7gxd3M-Qe2mvKlqgy8k2cCGdy9daaeARbijERXFefG06h6xPsd8VhDHk_P8fcnjrT2QEFILBI05-W63vtfIgKDqJVM3yDRkiN7qIdb-ZUkGAv7Nb0zzaTLF-BKlmaACB2k0CRQn9ISm1pRrWt53OE6CxyNGIxQL18aYsjZK_d7c_o8MNhx-FTyZf58zxQXYH74ePiGMmj54LJ27IBPTzMCcklAsi96jc" alt="Beard grooming and skin fade" class="w-full h-48 object-cover">
+            </div>
+            <figcaption class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Beard Grooming</figcaption>
+          </figure>
+          <figure class="flex flex-col gap-2">
+            <div class="overflow-hidden rounded border border-light-outline-variant bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBm7zGjAlUambFiHb7iq4joGWGNdUUeFuFoU-Ysi4b0Ae2hoTg69AcLCKKq_KqlIsDi7Db41gwbUAdVMywQsw9H2jIg7TQ_kxr7DNnzfFBmeapDfJ3SRFtsZITziFC9WYJ9wkWK04ZgqwLs995FEGIK79pDeZQI_egOqktXTHa-ILLTig3NWV1yyr2JnV_A4iweGWTBsuoUJz8bSKdLl-kNvfb7cSfLLfLIUf_mbEQM1zv6QBZd2q53HoWVw" alt="High fade haircut" class="w-full h-48 object-cover">
+            </div>
+            <figcaption class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">High Fade</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Stacked Service Cards -->
+      <section id="services" class="px-4 py-10 border-b border-light-outline-variant flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-widest" data-design-text-token="label-md">Menu</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Grooming Services</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Tap Select Service to prefill your booking request.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <!-- 1. Classic Haircut -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+            <div class="flex flex-col gap-2">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Classic Haircut</h3>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$55</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Tailored scissor and clipper cut finished with a neck shave and natural styling.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">45 min</span>
+              <button type="button" onclick="selectService(&#39;Classic Haircut ($55 · 45 min)&#39;)" class="px-4 py-2.5 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md">Select Service</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 2. Low Fade -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+            <div class="flex flex-col gap-2">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Low Fade</h3>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$60</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Subtle taper starting low around the ear while keeping weight and texture on top.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">45 min</span>
+              <button type="button" onclick="selectService(&#39;Low Fade ($60 · 45 min)&#39;)" class="px-4 py-2.5 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md">Select Service</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 3. Mid Fade -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+            <div class="flex flex-col gap-2">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mid Fade</h3>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$60</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Balanced mid-temple blend offering crisp contrast on the sides and versatile crown length.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">45 min</span>
+              <button type="button" onclick="selectService(&#39;Mid Fade ($60 · 45 min)&#39;)" class="px-4 py-2.5 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md">Select Service</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 4. High Fade -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+            <div class="flex flex-col gap-2">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">High Fade</h3>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$60</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Sharp, elevated fade with tight sides and clean hairline definition.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">45 min</span>
+              <button type="button" onclick="selectService(&#39;High Fade ($60 · 45 min)&#39;)" class="px-4 py-2.5 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md">Select Service</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 5. Skin Fade -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+            <div class="flex flex-col gap-2">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Skin Fade</h3>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$65</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Zero-foil shaver transition blended smoothly into scissor-crafted length.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">50 min</span>
+              <button type="button" onclick="selectService(&#39;Skin Fade ($65 · 50 min)&#39;)" class="px-4 py-2.5 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md">Select Service</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 6. Haircut & Beard Trim -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+            <div class="flex flex-col gap-2">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Haircut &amp; Beard Trim</h3>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$80</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Full haircut or fade paired with beard sculpting, razor line-up, and balm finish.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">60 min</span>
+              <button type="button" onclick="selectService(&#39;Haircut &amp; Beard Trim ($80 · 60 min)&#39;)" class="px-4 py-2.5 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md">Select Service</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 7. Beard Grooming -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+            <div class="flex flex-col gap-2">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Beard Grooming</h3>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$35</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Precision shaping, straight-razor detailing, hot towel steam, and conditioning oil.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">30 min</span>
+              <button type="button" onclick="selectService(&#39;Beard Grooming ($35 · 30 min)&#39;)" class="px-4 py-2.5 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md">Select Service</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 8. Kids Haircut -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+            <div class="flex flex-col gap-2">
+              <header class="flex items-baseline justify-between gap-3">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kids Haircut</h3>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$40</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Patient, clean scissor or clipper cut for ages 12 and under.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">30 min</span>
+              <button type="button" onclick="selectService(&#39;Kids Haircut ($40 · 30 min)&#39;)" class="px-4 py-2.5 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-md hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md">Select Service</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="px-4 py-10 bg-light-surface-container-low border-b border-light-outline-variant flex flex-col gap-5">
+        <div class="overflow-hidden rounded border border-light-outline-variant bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrATFugLWisrxLuL9jqy-ELufzp4nwCDyP94bSCkpdQSwc-oJglue8Jxsahv3CLlM7eeD67f_20bRZyCuigrQvRMPvsWWyKIBdrYrBh-e_Wuwhr_52oLDxFXntXk3Ty67EhZ6xhw9XIToJObQmPjZTGn74FCRNhek5KFeMPplC03eHPviwIglC5HHo5imeEojfX_cRSTdWUz4-MBHY5kJklVKA1yH0ln_pOyFYj5kE1f8A7FmoRaddSugA" alt="FORME Barbershop interior" class="w-full h-56 object-cover">
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-widest" data-design-text-token="label-md">About FORME</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">Focused craft. Unhurried chairs.</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            FORME strips away the noise of traditional barbershops in favor of quiet focus and technical discipline. Every appointment is scheduled with time to get the blend and finish right.
+          </p>
+        </div>
+      </section>
+
+      <!-- Full-Width Mobile Booking Form -->
+      <section id="booking" class="px-4 py-10 border-b border-light-outline-variant flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-widest" data-design-text-token="label-md">Appointments</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Request Your Chair</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            No account needed. Submitting opens WhatsApp with your request prefilled for shop confirmation.
+          </p>
+        </div>
+
+        <div class="p-4 bg-light-secondary-container border border-light-outline-variant rounded flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-light-on-secondary-container mt-0.5" aria-hidden="true">info</span>
+          <p class="font-body text-body-md text-light-on-secondary-container text-pretty" data-design-text-token="body-md">
+            Appointments are requests and require confirmation from the barbershop.
+          </p>
+        </div>
+
+        <form id="booking-form" novalidate class="flex flex-col gap-5">
+          <label class="flex flex-col gap-1.5 w-full">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Full name *</span>
+            <input id="full-name" type="text" required placeholder="Marcus Vance" class="w-full px-3.5 py-3 bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline-variant rounded font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <span id="full-name-error" role="alert" class="hidden font-body text-body-md text-light-error" data-design-text-token="body-md">Please enter your full name.</span>
+          </label>
+
+          <label class="flex flex-col gap-1.5 w-full">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Phone number *</span>
+            <input id="phone-number" type="tel" inputmode="tel" required placeholder="(310) 555-0142" class="w-full px-3.5 py-3 bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline-variant rounded font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <span id="phone-error" role="alert" class="hidden font-body text-body-md text-light-error" data-design-text-token="body-md">Please enter a valid phone number.</span>
+          </label>
+
+          <label class="flex flex-col gap-1.5 w-full">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Selected service *</span>
+            <select id="selected-service" required class="w-full px-3.5 py-3 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value disabled selected>Choose a service</option>
+              <option value="Classic Haircut ($55 · 45 min)">Classic Haircut ($55 · 45 min)</option>
+              <option value="Low Fade ($60 · 45 min)">Low Fade ($60 · 45 min)</option>
+              <option value="Mid Fade ($60 · 45 min)">Mid Fade ($60 · 45 min)</option>
+              <option value="High Fade ($60 · 45 min)">High Fade ($60 · 45 min)</option>
+              <option value="Skin Fade ($65 · 50 min)">Skin Fade ($65 · 50 min)</option>
+              <option value="Haircut &amp; Beard Trim ($80 · 60 min)">Haircut &amp; Beard Trim ($80 · 60 min)</option>
+              <option value="Beard Grooming ($35 · 30 min)">Beard Grooming ($35 · 30 min)</option>
+              <option value="Kids Haircut ($40 · 30 min)">Kids Haircut ($40 · 30 min)</option>
+            </select>
+            <span id="service-error" role="alert" class="hidden font-body text-body-md text-light-error" data-design-text-token="body-md">Please select a grooming service.</span>
+          </label>
+
+          <label class="flex flex-col gap-1.5 w-full">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Preferred date *</span>
+            <input id="preferred-date" type="date" required class="w-full px-3.5 py-3 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <span id="date-error" role="alert" class="hidden font-body text-body-md text-light-error" data-design-text-token="body-md">Please choose a preferred date.</span>
+          </label>
+
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Preferred appointment time *</span>
+            <input type="hidden" id="preferred-time" value>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" onclick="selectTime(this, &#39;10:00 AM&#39;)" class="time-slot px-2.5 py-3 border border-light-outline-variant rounded font-mono text-mono-sm text-light-on-surface bg-light-surface-container-lowest">10:00 AM</button>
+              <button type="button" onclick="selectTime(this, &#39;11:30 AM&#39;)" class="time-slot px-2.5 py-3 border border-light-outline-variant rounded font-mono text-mono-sm text-light-on-surface bg-light-surface-container-lowest">11:30 AM</button>
+              <button type="button" onclick="selectTime(this, &#39;1:00 PM&#39;)" class="time-slot px-2.5 py-3 border border-light-outline-variant rounded font-mono text-mono-sm text-light-on-surface bg-light-surface-container-lowest">1:00 PM</button>
+              <button type="button" onclick="selectTime(this, &#39;2:30 PM&#39;)" class="time-slot px-2.5 py-3 border border-light-outline-variant rounded font-mono text-mono-sm text-light-on-surface bg-light-surface-container-lowest">2:30 PM</button>
+              <button type="button" onclick="selectTime(this, &#39;4:00 PM&#39;)" class="time-slot px-2.5 py-3 border border-light-outline-variant rounded font-mono text-mono-sm text-light-on-surface bg-light-surface-container-lowest">4:00 PM</button>
+              <button type="button" onclick="selectTime(this, &#39;5:30 PM&#39;)" class="time-slot px-2.5 py-3 border border-light-outline-variant rounded font-mono text-mono-sm text-light-on-surface bg-light-surface-container-lowest">5:30 PM</button>
+            </div>
+            <span id="time-error" role="alert" class="hidden font-body text-body-md text-light-error" data-design-text-token="body-md">Please pick a preferred time slot.</span>
+          </div>
+
+          <label class="flex flex-col gap-1.5 w-full">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Preferred barber</span>
+            <select id="preferred-barber" class="w-full px-3.5 py-3 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="Any Available Barber">Any Available Barber</option>
+              <option value="Julian Reyes">Julian Reyes</option>
+              <option value="Devon Brooks">Devon Brooks</option>
+              <option value="Mateo Silva">Mateo Silva</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-1.5 w-full">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Additional notes</span>
+            <textarea id="additional-notes" rows="3" placeholder="Guard preference, styling notes..." class="w-full px-3.5 py-3 bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline-variant rounded font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          </label>
+
+          <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-light-primary text-light-on-primary rounded font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Submit Appointment Request</span>
+          </button>
+
+          <div id="booking-confirmation" class="hidden p-4 bg-light-surface-container-low border border-light-outline-variant rounded flex flex-col gap-3">
+            <div class="flex items-center gap-2 text-success">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+              <span class="font-title text-title-md" data-design-text-token="title-md">WhatsApp Request Ready</span>
+            </div>
+            <p id="whatsapp-preview-text" class="font-mono text-mono-sm text-light-on-surface-variant whitespace-pre-line" data-design-text-token="mono-sm"></p>
+            <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 font-label text-label-lg text-light-on-surface underline">
+              <span data-design-text-token="label-lg">Open WhatsApp Conversation</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </form>
+      </section>
+
+      <!-- Mobile Contact Section -->
+      <section id="contact" class="px-4 py-10 bg-light-surface-container-low flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-widest" data-design-text-token="label-md">Visit Us</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Los Angeles Studio</h2>
+        </div>
+
+        <div class="flex flex-col gap-4 p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Location</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Los Angeles, California (Placeholder)</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Phone</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">(310) 555-0199</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Opening Hours</span>
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tue – Sat: 9:00 AM – 7:00 PM · Sun: 10:00 AM – 5:00 PM</span>
+          </div>
+        </div>
+
+        <!-- Map Placeholder -->
+        <div class="p-6 bg-light-surface-container border border-light-outline-variant rounded flex flex-col items-center text-center gap-2">
+          <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+          </div>
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">FORME Barbershop · LA</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Map &amp; street address placeholder</span>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <a href="https://wa.me/13105550199?text=Hi%20FORME%2C%20I%27d%20like%20to%20inquire%20about%20an%20appointment." target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-light-primary text-light-on-primary rounded font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Message on WhatsApp</span>
+          </a>
+          <a href="#contact" class="w-full inline-flex items-center justify-center px-6 py-3 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-label-lg">
+            <span data-design-text-token="label-lg">Instagram @formebarber.la</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-light-primary text-light-on-primary px-4 pt-8 pb-24 flex flex-col gap-4">
+      <span class="font-display text-headline-lg-mobile uppercase tracking-tight" data-design-text-token="headline-lg-mobile">FORME</span>
+      <span class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">GOOD CUTS. NO COMPROMISE. · Los Angeles, CA</span>
+      <span class="font-mono text-mono-sm text-light-on-primary-container tabular-nums" data-design-text-token="mono-sm">(310) 555-0199 · Tue–Sat 9AM–7PM</span>
+    </footer>
+
+    <!-- Floating AI Chatbot -->
+    <style>
+      @keyframes formeLauncherEnter {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .forme-launcher-enter {
+        animation: formeLauncherEnter 240ms cubic-bezier(0.2, 0, 0, 1) both;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .forme-launcher-enter { animation: none; }
+      }
+    </style>
+    <div class="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-3">
+      <!-- Responsive Mobile Chat Window (hidden by default) -->
+      <section id="forme-chat-window" aria-label="FORME Assistant" class="hidden w-[calc(100vw-2rem)] max-w-[358px] bg-light-surface-container-lowest border border-light-outline-variant rounded flex flex-col overflow-hidden">
+        <header class="px-4 py-3.5 bg-light-primary text-light-on-primary flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">forum</span>
+            <div class="flex flex-col">
+              <span class="font-title text-title-md leading-tight" data-design-text-token="title-md">FORME Assistant</span>
+              <span class="font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">Online · Ask us anything</span>
+            </div>
+          </div>
+          <button id="chat-close-btn" type="button" aria-label="Minimize chat" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-primary hover:bg-charcoal transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+          </button>
+        </header>
+
+        <div id="chat-messages" class="p-4 bg-light-surface-container-low flex flex-col gap-3 max-h-64 overflow-y-auto">
+          <div class="p-3 bg-light-surface-container-lowest border border-light-outline-variant rounded text-light-on-surface font-body text-body-md self-start max-w-[90%]" data-design-text-token="body-md">
+            Hey! Welcome to FORME. Looking for a fresh cut? We&#39;re here to help.
+          </div>
+          <div id="chat-suggestions" class="flex flex-wrap gap-1.5 pt-1">
+            <button type="button" onclick="sendSuggestedQuestion(&#39;What services do you offer?&#39;)" class="px-2.5 py-1.5 bg-light-surface-container-lowest border border-light-outline-variant rounded font-label text-label-md text-light-on-surface text-left">What services do you offer?</button>
+            <button type="button" onclick="sendSuggestedQuestion(&#39;What are your haircut prices?&#39;)" class="px-2.5 py-1.5 bg-light-surface-container-lowest border border-light-outline-variant rounded font-label text-label-md text-light-on-surface text-left">What are your haircut prices?</button>
+            <button type="button" onclick="sendSuggestedQuestion(&#39;What are your opening hours?&#39;)" class="px-2.5 py-1.5 bg-light-surface-container-lowest border border-light-outline-variant rounded font-label text-label-md text-light-on-surface text-left">What are your opening hours?</button>
+            <button type="button" onclick="sendSuggestedQuestion(&#39;How can I book an appointment?&#39;)" class="px-2.5 py-1.5 bg-light-surface-container-lowest border border-light-outline-variant rounded font-label text-label-md text-light-on-surface text-left">How can I book an appointment?</button>
+          </div>
+        </div>
+
+        <form id="chat-form" class="p-3 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center gap-2">
+          <input id="chat-input" type="text" placeholder="Ask a question..." aria-label="Ask FORME Assistant" class="flex-1 px-3 py-2 bg-light-surface-container-low text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline-variant rounded font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          <button type="submit" aria-label="Send message" class="inline-flex items-center justify-center w-10 h-10 bg-light-primary text-light-on-primary rounded">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Prominent AI Chatbot Launcher -->
+      <button id="chat-launcher-btn" type="button" aria-label="Chat with us" aria-expanded="false" aria-controls="forme-chat-window" class="forme-launcher-enter inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-light-primary text-light-on-primary border border-charcoal transition-colors duration-state-change ease-state-change hover:bg-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="relative inline-flex items-center justify-center">
+          <span id="chat-launcher-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">forum</span>
+          <span class="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-warm-beige border border-light-primary" aria-hidden="true"></span>
+        </span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Chat with us</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var dateInput = document.getElementById('preferred-date');
+      if (dateInput) {
+        dateInput.setAttribute('min', new Date().toISOString().split('T')[0]);
+      }
+    })();
+
+    var menuToggle = document.getElementById('mobile-menu-toggle');
+    var menuDrawer = document.getElementById('mobile-nav-drawer');
+    var menuIcon = document.getElementById('mobile-menu-icon');
+
+    function closeMobileMenu() {
+      menuDrawer.classList.add('hidden');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuIcon.textContent = 'menu';
+    }
+
+    menuToggle.addEventListener('click', function () {
+      var isHidden = menuDrawer.classList.contains('hidden');
+      if (isHidden) {
+        menuDrawer.classList.remove('hidden');
+        menuToggle.setAttribute('aria-expanded', 'true');
+        menuIcon.textContent = 'close';
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    function selectService(serviceLabel) {
+      var selectEl = document.getElementById('selected-service');
+      if (selectEl) {
+        selectEl.value = serviceLabel;
+        document.getElementById('service-error').classList.add('hidden');
+        selectEl.classList.remove('border-light-error');
+      }
+      var bookingEl = document.getElementById('booking');
+      if (bookingEl) {
+        bookingEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function selectTime(btn, timeValue) {
+      document.getElementById('preferred-time').value = timeValue;
+      document.getElementById('time-error').classList.add('hidden');
+      document.querySelectorAll('.time-slot').forEach(function (el) {
+        el.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+        el.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+      });
+      btn.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+    }
+
+    document.getElementById('booking-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var fullName = document.getElementById('full-name');
+      var phone = document.getElementById('phone-number');
+      var service = document.getElementById('selected-service');
+      var date = document.getElementById('preferred-date');
+      var time = document.getElementById('preferred-time');
+      var barber = document.getElementById('preferred-barber');
+      var notes = document.getElementById('additional-notes');
+
+      var valid = true;
+      function setError(input, errId, show) {
+        var err = document.getElementById(errId);
+        if (show) {
+          valid = false;
+          if (input) {
+            input.setAttribute('aria-invalid', 'true');
+            input.classList.add('border-light-error');
+          }
+          err.classList.remove('hidden');
+        } else {
+          if (input) {
+            input.removeAttribute('aria-invalid');
+            input.classList.remove('border-light-error');
+          }
+          err.classList.add('hidden');
+        }
+      }
+
+      setError(fullName, 'full-name-error', !fullName.value.trim());
+      setError(phone, 'phone-error', phone.value.trim().length < 7);
+      setError(service, 'service-error', !service.value);
+      setError(date, 'date-error', !date.value);
+      setError(null, 'time-error', !time.value);
+
+      if (!valid) return;
+
+      var messageLines = [
+        'Hello FORME Barbershop, I would like to request an appointment:',
+        '',
+        'Name: ' + fullName.value.trim(),
+        'Phone: ' + phone.value.trim(),
+        'Service: ' + service.value,
+        'Date: ' + date.value,
+        'Time: ' + time.value,
+        'Barber: ' + barber.value
+      ];
+      if (notes.value.trim()) {
+        messageLines.push('Notes: ' + notes.value.trim());
+      }
+      messageLines.push('', 'Please let me know if this slot is available.');
+
+      var fullMessage = messageLines.join('\n');
+      var waUrl = 'https://wa.me/13105550199?text=' + encodeURIComponent(fullMessage);
+
+      document.getElementById('whatsapp-preview-text').textContent = fullMessage;
+      document.getElementById('whatsapp-direct-link').setAttribute('href', waUrl);
+      document.getElementById('booking-confirmation').classList.remove('hidden');
+
+      window.open(waUrl, '_blank', 'noopener');
+    });
+
+    // AI Chatbot Interactions
+    var chatWindow = document.getElementById('forme-chat-window');
+    var chatLauncher = document.getElementById('chat-launcher-btn');
+    var chatLauncherIcon = document.getElementById('chat-launcher-icon');
+    var chatCloseBtn = document.getElementById('chat-close-btn');
+    var chatMessages = document.getElementById('chat-messages');
+    var chatForm = document.getElementById('chat-form');
+    var chatInput = document.getElementById('chat-input');
+
+    function toggleChat(open) {
+      var shouldOpen = typeof open === 'boolean' ? open : chatWindow.classList.contains('hidden');
+      if (shouldOpen) {
+        chatWindow.classList.remove('hidden');
+        chatLauncher.setAttribute('aria-expanded', 'true');
+        chatLauncherIcon.textContent = 'close';
+      } else {
+        chatWindow.classList.add('hidden');
+        chatLauncher.setAttribute('aria-expanded', 'false');
+        chatLauncherIcon.textContent = 'forum';
+      }
+    }
+
+    chatLauncher.addEventListener('click', function () { toggleChat(); });
+    chatCloseBtn.addEventListener('click', function () { toggleChat(false); });
+
+    function appendChatMessage(text, isUser) {
+      var msg = document.createElement('div');
+      msg.className = isUser
+        ? 'p-3 bg-light-primary text-light-on-primary rounded font-body text-body-md self-end max-w-[85%]'
+        : 'p-3 bg-light-surface-container-lowest border border-light-outline-variant rounded text-light-on-surface font-body text-body-md self-start max-w-[90%]';
+      msg.textContent = text;
+      chatMessages.appendChild(msg);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function getBotReply(query) {
+      var q = query.toLowerCase();
+      if (q.indexOf('service') !== -1 || q.indexOf('offer') !== -1) {
+        return 'We offer Classic Haircuts ($55), Low/Mid/High Fades ($60), Skin Fades ($65), Haircut & Beard Trim ($80), Beard Grooming ($35), and Kids Haircuts ($40).';
+      }
+      if (q.indexOf('cost') !== -1 || q.indexOf('price') !== -1 || q.indexOf('much') !== -1) {
+        return 'Haircuts range from $55 for a Classic Haircut to $65 for a Skin Fade. Haircut & Beard Trim is $80, and Beard Grooming is $35.';
+      }
+      if (q.indexOf('hour') !== -1 || q.indexOf('open') !== -1) {
+        return 'We are open Tue–Sat 9:00 AM – 7:00 PM, and Sun 10:00 AM – 5:00 PM. Closed Mondays.';
+      }
+      if (q.indexOf('book') !== -1 || q.indexOf('appointment') !== -1) {
+        return 'Tap "Select Service" on any service card or use the Request Your Chair form. Submitting opens WhatsApp with your details prefilled for confirmation.';
+      }
+      return 'Thanks for reaching out! Use our booking form to request a chair or tap the green WhatsApp button to message our Los Angeles studio directly.';
+    }
+
+    function sendSuggestedQuestion(question) {
+      appendChatMessage(question, true);
+      setTimeout(function () {
+        appendChatMessage(getBotReply(question), false);
+      }, 250);
+    }
+
+    chatForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var text = chatInput.value.trim();
+      if (!text) return;
+      chatInput.value = '';
+      appendChatMessage(text, true);
+      setTimeout(function () {
+        appendChatMessage(getBotReply(text), false);
+      }, 250);
+    });
+  </script>
+
+
+</body></html>

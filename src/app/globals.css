@@ -1,26 +1,103 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Fonts */
+  --font-display: var(--font-display), sans-serif;
+  --font-headline: var(--font-display), sans-serif;
+  --font-title: var(--font-sans), sans-serif;
+  --font-body: var(--font-sans), sans-serif;
+  --font-label: var(--font-sans), sans-serif;
+  --font-mono: var(--font-mono), monospace;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  /* Brand & Semantic Colors */
+  --color-warm-beige: #8C7D70;
+  --color-charcoal: #2A2A2A;
+  --color-success: #2E6F40;
+  --color-on-success: #FFFFFF;
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Light Theme Colors */
+  --color-light-primary: #141414;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #2A2A2A;
+  --color-light-on-primary-container: #F5F3F0;
+  --color-light-secondary: #695C50;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #EAE2DA;
+  --color-light-on-secondary-container: #392E24;
+  --color-light-tertiary: #30312F;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FBF9F6;
+  --color-light-on-background: #1B1C1A;
+  --color-light-surface: #FBF9F6;
+  --color-light-surface-dim: #DBDAD7;
+  --color-light-surface-bright: #FBF9F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F5F3F0;
+  --color-light-surface-container: #EFEEEB;
+  --color-light-surface-container-high: #EAE8E5;
+  --color-light-surface-container-highest: #E4E2DF;
+  --color-light-on-surface: #1B1C1A;
+  --color-light-surface-variant: #E4E2DF;
+  --color-light-on-surface-variant: #444748;
+  --color-light-outline: #747878;
+  --color-light-outline-variant: #C4C7C7;
+  --color-light-inverse-surface: #1B1C1A;
+  --color-light-inverse-on-surface: #F2F0ED;
+  --color-light-inverse-primary: #C8C6C5;
+
+  /* Dark Theme Colors */
+  --color-dark-primary: #F2F0ED;
+  --color-dark-on-primary: #141414;
+  --color-dark-primary-container: #2A2A2A;
+  --color-dark-on-primary-container: #F2F0ED;
+  --color-dark-secondary: #D5C3B5;
+  --color-dark-on-secondary: #392E24;
+  --color-dark-secondary-container: #514539;
+  --color-dark-on-secondary-container: #F2DFD0;
+  --color-dark-tertiary: #CAC6C4;
+  --color-dark-on-tertiary: #32302F;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #131412;
+  --color-dark-on-background: #E4E2DF;
+  --color-dark-surface: #131412;
+  --color-dark-surface-dim: #131412;
+  --color-dark-surface-bright: #393937;
+  --color-dark-surface-container-lowest: #0E0E0D;
+  --color-dark-surface-container-low: #1B1C1A;
+  --color-dark-surface-container: #1F201E;
+  --color-dark-surface-container-high: #2A2A28;
+  --color-dark-surface-container-highest: #343533;
+  --color-dark-on-surface: #E4E2DF;
+  --color-dark-surface-variant: #444748;
+  --color-dark-on-surface-variant: #C4C7C7;
+  --color-dark-outline: #8E9192;
+  --color-dark-outline-variant: #444748;
+  --color-dark-inverse-surface: #E4E2DF;
+  --color-dark-inverse-on-surface: #30312F;
+  --color-dark-inverse-primary: #5F5E5E;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section: 64px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin: 24px;
+
+  /* Border Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
 }
