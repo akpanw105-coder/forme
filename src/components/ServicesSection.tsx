@@ -9,67 +9,67 @@ export interface ServiceItem {
 export const SERVICES: ServiceItem[] = [
   {
     name: "Classic Haircut",
-    price: "$55",
+    price: "₦5,000",
     duration: "45 min",
     description:
       "Tailored scissor and clipper cut finished with a straight-razor neck shave and natural styling.",
-    optionValue: "Classic Haircut ($55 · 45 min)",
+    optionValue: "Classic Haircut (₦5,000 · 45 min)",
   },
   {
     name: "Low Fade",
-    price: "$60",
+    price: "₦6,000",
     duration: "45 min",
     description:
       "Subtle, seamless taper starting low around the ear and neckline while keeping weight and texture on top.",
-    optionValue: "Low Fade ($60 · 45 min)",
+    optionValue: "Low Fade (₦6,000 · 45 min)",
   },
   {
     name: "Mid Fade",
-    price: "$60",
+    price: "₦6,000",
     duration: "45 min",
     description:
       "Balanced mid-temple blend offering crisp contrast on the sides with versatile length through the crown.",
-    optionValue: "Mid Fade ($60 · 45 min)",
+    optionValue: "Mid Fade (₦6,000 · 45 min)",
   },
   {
     name: "High Fade",
-    price: "$60",
+    price: "₦6,000",
     duration: "45 min",
     description:
       "Sharp, elevated fade with tight sides and clean hairline definition for a bold, structured silhouette.",
-    optionValue: "High Fade ($60 · 45 min)",
+    optionValue: "High Fade (₦6,000 · 45 min)",
   },
   {
     name: "Skin Fade",
-    price: "$65",
+    price: "₦7,000",
     duration: "50 min",
     description:
       "Zero-foil shaver transition blended smoothly into scissor-crafted length with crisp detailing.",
-    optionValue: "Skin Fade ($65 · 50 min)",
+    optionValue: "Skin Fade (₦7,000 · 50 min)",
   },
   {
     name: "Haircut & Beard Trim",
-    price: "$80",
+    price: "₦8,000",
     duration: "60 min",
     description:
       "Full haircut or fade paired with beard sculpting, razor line-up, and soothing balm finish.",
-    optionValue: "Haircut & Beard Trim ($80 · 60 min)",
+    optionValue: "Haircut & Beard Trim (₦8,000 · 60 min)",
   },
   {
     name: "Beard Grooming",
-    price: "$35",
+    price: "₦3,000",
     duration: "30 min",
     description:
       "Precision shaping, cheek and neck straight-razor detailing, hot towel steam, and conditioning oil.",
-    optionValue: "Beard Grooming ($35 · 30 min)",
+    optionValue: "Beard Grooming (₦3,000 · 30 min)",
   },
   {
     name: "Kids Haircut",
-    price: "$40",
+    price: "₦4,000",
     duration: "30 min",
     description:
       "Patient, clean scissor or clipper cut for ages 12 and under, styled for everyday comfort.",
-    optionValue: "Kids Haircut ($40 · 30 min)",
+    optionValue: "Kids Haircut (₦4,000 · 30 min)",
   },
 ];
 

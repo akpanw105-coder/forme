@@ -9,7 +9,7 @@ export function Footer() {
             FORME
           </span>
           <span className="font-body text-[14px] leading-[22px] text-light-on-primary-container">
-            GOOD CUTS. NO COMPROMISE. · Los Angeles, CA
+            GOOD CUTS. NO COMPROMISE. · Lagos, Nigeria
           </span>
         </div>
 

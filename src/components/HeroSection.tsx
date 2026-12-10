@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 
-const HERO_IMAGE = "/forme-assets/hero-barber.jpeg";
+const HERO_IMAGE = "/forme-assets/hero-nigerian-barber.jpg";
 
 export function HeroSection() {
   return (
@@ -12,7 +12,7 @@ export function HeroSection() {
           <div className="relative w-full h-64 md:h-[540px] overflow-hidden rounded bg-light-surface-container-low border border-light-outline-variant">
             <Image
               src={HERO_IMAGE}
-              alt="Barber crafting a precision fade at FORME Barbershop in Los Angeles"
+              alt="Barber crafting a precision fade at FORME Barbershop in Lagos"
               fill
               sizes="(max-width: 1024px) 100vw, 58vw"
               className="object-cover"
@@ -23,7 +23,7 @@ export function HeroSection() {
 
         <div className="order-2 lg:order-1 lg:col-span-5 flex flex-col gap-4 md:gap-6">
           <span className="font-label text-[12px] leading-[16px] tracking-widest font-semibold text-light-secondary uppercase">
-            Los Angeles, California
+            Lagos, Nigeria
           </span>
           <h1 className="font-display text-[32px] leading-[36px] tracking-[-0.75px] md:text-[64px] md:leading-[68px] md:tracking-[-1.5px] font-bold text-light-on-surface uppercase text-balance">
             GOOD CUTS. NO COMPROMISE.

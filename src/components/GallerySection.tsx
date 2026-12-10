@@ -4,26 +4,26 @@ const galleryItems = [
   {
     title: "Low Fade",
     duration: "45 min",
-    alt: "Low fade haircut with textured top",
-    src: "/forme-assets/gallery-low-fade.jpeg",
+    alt: "Low fade haircut with clean beard",
+    src: "/forme-assets/gallery-low-fade.jpg",
   },
   {
     title: "Classic Haircut",
     duration: "45 min",
-    alt: "Classic scissor haircut with natural movement",
-    src: "/forme-assets/gallery-classic-cut.jpeg",
+    alt: "Classic low haircut with natural finish",
+    src: "/forme-assets/gallery-classic-cut.jpg",
   },
   {
     title: "Beard & Skin Fade",
     duration: "60 min",
-    alt: "Sharp beard grooming and skin fade",
-    src: "/forme-assets/gallery-beard-fade.jpeg",
+    alt: "Sharp beard grooming and skin fade line-up",
+    src: "/forme-assets/gallery-beard-fade.jpg",
   },
   {
     title: "High Fade",
     duration: "45 min",
     alt: "Clean high fade with sharp hairline",
-    src: "/forme-assets/gallery-high-fade.jpeg",
+    src: "/forme-assets/gallery-high-fade.jpg",
   },
 ];
 
@@ -37,7 +37,7 @@ export function GallerySection() {
               The Standard
             </span>
             <h2 className="font-headline text-[28px] leading-[32px] tracking-[-0.5px] md:text-[44px] md:leading-[48px] md:tracking-[-0.8px] font-bold text-light-on-surface text-balance">
-              Architectural grooming in the heart of Los Angeles.
+              Architectural grooming in the heart of Lagos.
             </h2>
           </div>
           <div className="lg:col-span-6">

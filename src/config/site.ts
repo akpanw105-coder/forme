@@ -2,8 +2,8 @@ export const WHATSAPP_PLACEHOLDER = "1XXXXXXXXXX";
 
 export const siteConfig = {
   name: "FORME Barbershop",
-  description: "Modern barbershop in Los Angeles, California.",
-  location: "Los Angeles, California",
+  description: "Modern barbershop in Lagos, Nigeria.",
+  location: "Lagos, Nigeria",
   logo: {
     src: "/images/forme-logo.svg",
     alt: "FORME Barbershop logo",

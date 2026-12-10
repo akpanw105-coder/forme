@@ -17,10 +17,10 @@ interface ChatResponseBody {
 
 const SHOP_INFO = {
   name: "FORME Barbershop",
-  location: "Los Angeles, California",
+  location: "Lagos, Nigeria",
   phone: "(310) 555-0199",
   hours: "Tue – Sat: 9:00 AM – 7:00 PM · Sun: 10:00 AM – 5:00 PM · Mon: Closed",
-  instagram: "@formebarber.la",
+  instagram: "@formebarber.ng",
   barbers: ["Any Available Barber", "Julian Reyes", "Devon Brooks", "Mateo Silva"],
   timeSlots: ["10:00 AM", "11:30 AM", "1:00 PM", "2:30 PM", "4:00 PM", "5:30 PM"],
 };
@@ -123,7 +123,7 @@ function generateReceptionistReply(rawMessage: string): ChatResponseBody {
 
   // Hours & Location
   if (
-    /\b(hour|hours|open|opening|close|closing|when|location|address|where|los angeles|map|phone|call|contact|walk-in|walk in)\b/.test(
+    /\b(hour|hours|open|opening|close|closing|when|location|address|where|lagos|nigeria|map|phone|call|contact|walk-in|walk in)\b/.test(
       msg
     )
   ) {

@@ -10,7 +10,7 @@ export function ContactSection() {
               Visit Us
             </span>
             <h2 className="font-headline text-[28px] leading-[32px] tracking-[-0.5px] md:text-[44px] md:leading-[48px] md:tracking-[-0.8px] font-bold text-light-on-surface">
-              Los Angeles Studio
+              Lagos Studio
             </h2>
             <p className="font-body text-[14px] leading-[22px] md:text-[16px] md:leading-[26px] text-light-on-surface-variant text-pretty">
               Walk-ins welcome when chairs are open. Message us directly on WhatsApp for same-day availability.
@@ -23,7 +23,7 @@ export function ContactSection() {
                 Location
               </span>
               <span className="font-title text-[16px] leading-[24px] font-semibold text-light-on-surface">
-                Los Angeles, California (Location Placeholder)
+                Lagos, Nigeria (Location Placeholder)
               </span>
             </div>
             <div className="flex flex-col gap-1">
@@ -56,14 +56,14 @@ export function ContactSection() {
               href="#contact"
               className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-transparent text-light-on-surface border border-light-outline-variant rounded font-label text-[14px] leading-[20px] tracking-[0.2px] font-semibold transition-colors duration-150 ease-out hover:bg-light-surface-container-high hover:border-light-primary"
             >
-              <span>Instagram @formebarber.la</span>
+              <span>Instagram @formebarber.ng</span>
             </a>
           </div>
         </div>
 
         <div className="lg:col-span-7">
           <div className="h-full min-h-[280px] md:min-h-[360px] bg-[#141414] text-[#f5f3ef] border border-light-outline-variant rounded p-6 md:p-8 flex flex-col justify-between relative overflow-hidden">
-            {/* Subtle dark Los Angeles street-grid & arterial map graphic */}
+            {/* Subtle dark Lagos street-grid & arterial map graphic */}
             <svg
               aria-hidden="true"
               viewBox="0 0 800 500"
@@ -133,7 +133,7 @@ export function ContactSection() {
                 34.0522° N, 118.2437° W
               </span>
               <span className="px-3 py-1 bg-[#1f1f1f]/90 border border-[#333333] rounded font-label text-[12px] leading-[16px] tracking-[0.4px] font-semibold text-[#c5a46d]">
-                Los Angeles, CA
+                Lagos, Nigeria
               </span>
             </div>
 
@@ -151,16 +151,16 @@ export function ContactSection() {
                 FORME Barbershop
               </span>
               <span className="font-body text-[14px] leading-[22px] text-[#c7c2ba]">
-                Los Angeles, California
+                Lagos, Nigeria
               </span>
             </div>
 
             <div className="relative z-10 flex items-center justify-between border-t border-[#2c2c2c] pt-4">
               <span className="font-body text-[13px] leading-[20px] text-[#a8a29e]">
-                Los Angeles Studio
+                Lagos Studio
               </span>
               <span className="font-mono text-[12px] leading-[16px] tracking-[0.2px] font-medium text-[#f5f3ef]">
-                LA, CA
+                Lagos, Nigeria
               </span>
             </div>
           </div>

@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const ABOUT_IMAGE = "/forme-assets/about-studio.jpeg";
+const ABOUT_IMAGE = "/forme-assets/about-nigerian-barber.jpg";
 
 export function AboutSection() {
   return (
@@ -13,7 +13,7 @@ export function AboutSection() {
           <div className="relative w-full h-64 md:h-[420px] overflow-hidden rounded border border-light-outline-variant bg-light-surface-container">
             <Image
               src={ABOUT_IMAGE}
-              alt="Minimalist interior of FORME Barbershop in Los Angeles"
+              alt="Nigerian barber crafting a precision fade at FORME Barbershop in Lagos"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
@@ -29,7 +29,7 @@ export function AboutSection() {
             Focused craft. Unhurried chairs.
           </h2>
           <p className="font-body text-[14px] leading-[22px] md:text-[16px] md:leading-[26px] text-light-on-surface-variant max-w-prose text-pretty">
-            Founded in Los Angeles, FORME strips away the noise of traditional barbershops in favor of quiet focus and technical discipline. Every appointment is scheduled with enough time to get the blend, balance, and finish right—without rushing you out of the chair.
+            Founded in Lagos, FORME strips away the noise of traditional barbershops in favor of quiet focus and technical discipline. Every appointment is scheduled with enough time to get the blend, balance, and finish right—without rushing you out of the chair.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6 pt-4 border-t border-light-outline-variant">

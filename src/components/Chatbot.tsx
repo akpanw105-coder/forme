@@ -175,7 +175,7 @@ export function Chatbot() {
                 FORME Receptionist
               </span>
               <span className="font-label text-[11px] leading-[14px] text-light-on-primary/75">
-                Virtual Assistant · Los Angeles
+                Virtual Assistant · Lagos
               </span>
             </div>
           </div>
