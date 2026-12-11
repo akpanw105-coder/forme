@@ -101,3 +101,7 @@
   --radius-lg: 8px;
   --radius-full: 9999px;
 }
+
+html {
+  scroll-behavior: smooth;
+}
